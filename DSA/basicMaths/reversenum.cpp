@@ -12,6 +12,6 @@ int reverseNum(int n){
     return revNum;
 }
 int main(){
-    cout << reverseNum(25);
+    cout << reverseNum(10400);
     
 }

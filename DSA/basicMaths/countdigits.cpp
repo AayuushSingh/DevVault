@@ -1,5 +1,4 @@
 // int n = 7789
-
 #include<iostream>
 using namespace std;
 int countDigits(int num) {
